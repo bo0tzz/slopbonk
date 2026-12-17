@@ -123,9 +123,9 @@
 							<Text class="mt-1 whitespace-pre-line">{comment.body}</Text>
 							{#each comment.edits as edit (edit.replacedAt.getTime())}
 								<div class="mt-3 border-l-2 border-light-300 pl-3">
-									<Text size="small" color="muted"
-										>Earlier version, until {when(edit.replacedAt)}</Text
-									>
+									<Text size="small" color="muted">
+										Earlier version, until {when(edit.replacedAt)}
+									</Text>
 									<Text class="mt-1 whitespace-pre-line text-light-600">{edit.body}</Text>
 								</div>
 							{/each}
