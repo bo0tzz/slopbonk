@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.3](https://github.com/bo0tzz/slopbonk/compare/v0.5.2...v0.5.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update svelte ([#40](https://github.com/bo0tzz/slopbonk/issues/40)) ([ed6727d](https://github.com/bo0tzz/slopbonk/commit/ed6727dfcbf00c3751884c0baf2dd69311558fd2))
+
 ## [0.5.2](https://github.com/bo0tzz/slopbonk/compare/v0.5.1...v0.5.2) (2026-12-17)
 
 
