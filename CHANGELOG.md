@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.5.2](https://github.com/bo0tzz/slopbonk/compare/v0.5.1...v0.5.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency vitest to v5.1.2 ([#45](https://github.com/bo0tzz/slopbonk/issues/45)) ([0195f5f](https://github.com/bo0tzz/slopbonk/commit/0195f5f9510beadbfc361a2b19a4ae6cd3d930aa))
+* **deps:** update eslint ([#41](https://github.com/bo0tzz/slopbonk/issues/41)) ([e3beeec](https://github.com/bo0tzz/slopbonk/commit/e3beeec9a77271e7f22d9351eeece522460c83ad))
+* **deps:** update github actions ([#37](https://github.com/bo0tzz/slopbonk/issues/37)) ([656a4e9](https://github.com/bo0tzz/slopbonk/commit/656a4e91a2f420f02db9163a1eaa04dc07da4213))
+* **deps:** update node ([#38](https://github.com/bo0tzz/slopbonk/issues/38)) ([1dd9c2d](https://github.com/bo0tzz/slopbonk/commit/1dd9c2dae8f5a542754bdc2efc156f8be5e8430d))
+* **deps:** update non-major dependencies ([#43](https://github.com/bo0tzz/slopbonk/issues/43)) ([783ca94](https://github.com/bo0tzz/slopbonk/commit/783ca946071171f76944027ef37100740917c008))
+* **deps:** update octokit ([#47](https://github.com/bo0tzz/slopbonk/issues/47)) ([f957433](https://github.com/bo0tzz/slopbonk/commit/f957433590ba284e23f26e0e5b5287d9ccf28a9d))
+* **deps:** update pnpm to v12.29.0 ([#42](https://github.com/bo0tzz/slopbonk/issues/42)) ([4fac86a](https://github.com/bo0tzz/slopbonk/commit/4fac86aed8aa81b152408cf8edb7b3d5933f43ae))
+* **deps:** update tailwind to v4.3.5 ([#44](https://github.com/bo0tzz/slopbonk/issues/44)) ([bd581e0](https://github.com/bo0tzz/slopbonk/commit/bd581e0ddf76c16dc776378bb383c5fbd893918e))
+
 ## [0.5.1](https://github.com/bo0tzz/slopbonk/compare/v0.5.0...v0.5.1) (2026-10-24)
 
 
