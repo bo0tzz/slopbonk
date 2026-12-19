@@ -212,7 +212,7 @@ importers:
         version: 0.8.1
       '@immich/ui':
         specifier: ^0.96.0
-        version: 0.96.1(@sveltejs/kit@3.5.3(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.76.0))(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))
+        version: 0.96.2(@sveltejs/kit@3.5.3(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.76.0))(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))
       '@mdi/js':
         specifier: ^7.4.47
         version: 7.4.47
@@ -360,8 +360,8 @@ packages:
     resolution: {integrity: sha512-XIDFVC9rlr5VwVQD2nWbCqd1R8jNOoguOYvDVUSLEUkFxjS3O3UtO79rxyG7AzYLLkT6+aJ8Mzh9Q7Rtbh4gXA==}
     hasBin: true
 
-  '@immich/ui@0.96.1':
-    resolution: {integrity: sha512-dxmtBSM4Y9Ar8NN+jqwD6L/AEbN1DUys46frAeE5O1iu/1vtnGNnxNBPyu8adUit8NypRtVzYAkj65rnlnRkhQ==}
+  '@immich/ui@0.96.2':
+    resolution: {integrity: sha512-xq3Hq+OjmevgZWBPvGYZEas/cNnQm3FAtgayQbnb8Tr8TqcUadPyDFMtclfwGBD6fZQE4SuOpD+D8IgdrGpG5Q==}
     peerDependencies:
       '@sveltejs/kit': ^2.13.0 || ^3.0.0
       svelte: ^5.29.0
@@ -1924,7 +1924,7 @@ snapshots:
       pg-connection-string: 2.14.1
       postgres: 4.3.0
 
-  '@immich/ui@0.96.1(@sveltejs/kit@3.5.3(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.76.0))(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
+  '@immich/ui@0.96.2(@sveltejs/kit@3.5.3(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.76.0))(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
     dependencies:
       '@internationalized/date': 3.12.4
       '@mdi/js': 7.4.47
