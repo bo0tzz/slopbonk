@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     services:
       postgres:
-        image: postgres:18@sha256:74935e72241653ca55e0414067e6d8763aceb8a810eb51b452253ec3dcfc4336
+        image: postgres:18@sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc
         env:
           POSTGRES_USER: slopbonk
           POSTGRES_PASSWORD: slopbonk
@@ -31,7 +31,7 @@ jobs:
       DATABASE_URL: postgres://slopbonk:slopbonk@localhost:5432/slopbonk
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      - uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
       - run: pnpm install --frozen-lockfile
       - run: mise run check
       - run: mise run lint
